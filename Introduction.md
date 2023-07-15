@@ -1,8 +1,8 @@
-This folder contains whatever I have learnt so far building this repository, primarily as a reference to myself. Feel free to use this to aid you in your process.
+Computer vision is an umbrella term that encapsulates several complex topics, but to distill it simply, it is about "how a computer sees the world" Let's try to further understand the medium in which this computer does so.
 
 ## Image basics
 
-Computer vision is an umbrella term that encapsulates several complex topics, but to distill it simply, it is about "how a computer sees the world." Any visual data, whether from an image or a video, is essentially a series of pixels, where each pixel represents an RGB value (or HSL, RGBA), and each integer holds a value between 0 and 255, describing the intensity of the color channel it represents. So with this, it would not be wrong to say that an image is essentially a grid of pixels, and computer vision involves processing and analyzing this grid to make sense of the visual information it contains.
+Any visual data, whether from an image or a video, is essentially a series of pixels, where each pixel represents an RGB value (or HSL, RGBA), and each integer holds a value between 0 and 255, describing the intensity of the color channel it represents. So with this, it would not be wrong to say that an image is an array or list of integer values, and computer vision involves processing and analyzing this list to make sense of the visual information it contains.
 
 ```
 Image {
@@ -17,10 +17,10 @@ Image {
 }
 ```
 
-And through this abstract representation we can essentially describe any image possible (in this case videos would basically be series of images). So to conclude, Computer vision essentially consists of applying mathematical transformations on a matrix of integers.
+Through this abstract representation we can essentially describe any image possible (in this case videos would basically be series of images). So then Computer vision essentially essentially becomes application of mathematical transformations on an array of integers.
 
 ## Why CV?
 
-From the clever filters in Photoshop to complex real time "spatial" computing (AR/VR), the key to it all is a little bit of math and bit wizardry. Blurring is the pillar of avoiding copyright infringement and taking dramatic selfies, There are several ways to go about implementing it, we will delve further into it in the next section
+From the clever filters in Photoshop to complex real time "spatial" computing (AR/VR), the key to it all is a little bit of math and bit wizardry. As early as 60s humans have been trying to figure out how they can apply computation to visual data. In my opinion the field really took off around 2009 on google's introduction of robot cars, which ultimately led to the self-driving car master-race which truly test our capabilities of image processing and machine learning. 
 
-
+sticking to the theme of [*KISS (Keep it simple, stupid!)*](https://en.wikipedia.org/wiki/KISS_principle) let's first try to understand image filtering and pixel manipulation. See you in the next section :) 
