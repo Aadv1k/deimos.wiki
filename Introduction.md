@@ -1,5 +1,3 @@
-# Computer Vision 404
-
 This folder contains whatever I have learnt so far building this repository, primarily as a reference to myself. Feel free to use this to aid you in your process.
 
 ## Introduction
