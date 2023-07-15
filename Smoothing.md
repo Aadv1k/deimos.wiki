@@ -12,8 +12,8 @@ With that out of the way, a smoothing function is one such convolution which ser
 > Here is the Mean or Box filter (at the right)
  
 <div>
-  <img src="./images/img1.jpg" alt="original flowers" style="width: 300px; display: inline"> 
-  <img src="./images/img1-mean-9.png" alt="blurred flowers" style="width: 300px; display: inline"/>
+  <img src="./images/img1.jpg" alt="original flowers" width="300" align="left">
+  <img src="./images/img1-mean-9.png" alt="blurred flowers" width="300" align="left"/>
 </div>
 
 But what the heck is mean filter? will it tell me to shut up? Well no, it implies the **mathematical mean**
